@@ -1,7 +1,7 @@
 Package: animint2data
 Type: Package
 Title: Data for Animint2
-Version: 2025.11.14
+Version: 2026.12.4
 Authors@R: c(
     person("Toby", "Hocking",
      email="toby.hocking@r-project.org",
